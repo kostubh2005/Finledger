@@ -1,0 +1,218 @@
+
+/* =========================
+   1. Global Styles
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fa;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   2. Header
+   ========================= */
+
+header {
+    background-color: #10243e;
+    color: white;
+    padding: 20px 32px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin: 4px 0 0;
+    color: #cbd5e1;
+}
+
+
+/* =========================
+   3. Main Dashboard
+   ========================= */
+
+main {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+
+/* =========================
+   4. Reusable Cards
+   ========================= */
+
+.card {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #10243e;
+}
+
+
+/* =========================
+   5. Wallet Balance
+   ========================= */
+
+.balance {
+    color: #15803d;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+
+/* =========================
+   6. Transfer Form
+   ========================= */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+input:focus {
+    border-color: #2563eb;
+    outline: 2px solid #93c5fd;
+    outline-offset: 1px;
+}
+
+
+/* =========================
+   7. Buttons
+   ========================= */
+
+button {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button:active {
+    background-color: #1e40af;
+}
+
+button:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   8. Transaction Table
+   ========================= */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #f1f5f9;
+    font-weight: 600;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* =========================
+   9. Transaction Status
+   ========================= */
+
+.status-success {
+    color: #15803d;
+    font-weight: 600;
+}
+
+.status-failed {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+
+/* =========================
+   10. Responsive Design
+   ========================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 16px 20px;
+    }
+
+    main {
+        margin: 16px auto;
+        padding: 0 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .balance {
+        font-size: 28px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
