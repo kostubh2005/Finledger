@@ -1,11 +1,14 @@
-
+=
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>FinLedger</title>
+
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
 
   <body>
@@ -20,14 +23,14 @@
       <!-- Wallet Balance -->
       <section class="card">
         <h2>Wallet Balance</h2>
-        <p class="balance">₹1,000</p>
+        <p id="wallet-balance" class="balance">₹1,000</p>
       </section>
 
       <!-- Transfer Money -->
       <section class="card">
         <h2>Transfer Money</h2>
 
-        <form>
+        <form id="transfer-form">
           <div class="form-group">
             <label for="recipient">Recipient:</label>
             <input
@@ -47,12 +50,16 @@
               name="amount"
               placeholder="Enter amount"
               min="1"
+              step="1"
               required
             />
           </div>
 
           <button type="submit">Send Money</button>
         </form>
+
+        <!-- Transaction feedback -->
+        <p id="message" class="message" role="status"></p>
       </section>
 
       <!-- Recent Transactions -->

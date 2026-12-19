@@ -189,7 +189,34 @@ tbody tr:hover {
 
 
 /* =========================
-   10. Responsive Design
+   10. Feedback Messages
+   ========================= */
+
+.message {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.message:not(:empty) {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.message.success {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.message.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+
+/* =========================
+   11. Responsive Design
    ========================= */
 
 @media (max-width: 600px) {
